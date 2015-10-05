@@ -1,4 +1,3 @@
-# Shell:
 TL:DR: ZSH + Oh-My-ZSH
 
 #### ZSH Shell
